@@ -33,4 +33,14 @@ A simple, interactive command-line tracker for keeping up with the books I read 
    git clone <your-repo-url>
    cd <your-repo-folder>
 
+
+2. **install dependencies**
+   ```bash
+   pip install rich questionary
+
+3. **Run the tool:**
+   ```bash
+   python3 src/main.py
+
+
 > Help me get a job dudeeee.......
