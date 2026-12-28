@@ -1,6 +1,7 @@
 # 📚 Reading & Learning Log (CLI)
 
-A simple, interactive command-line tracker for keeping up with the books I read and the stuff I actually learn from them. Built with Python, SQLite, `questionary`, and `rich`—no boring `press 1, press 2` menus, just arrow keys and clean terminal tables ;). ✨
+A simple, interactive command-line tracker for keeping up with the books I read and the stuff I actually learn from them. Built with Python, SQLite, `questionary`, and `rich`—no boring `press 1, press 2` menus, just arrow keys and clean terminal tables). ✨
+# Hand written for practice ;)
 
 > **Note:** This is the **initial version (v0.1)**! Core stuff works end-to-end, and there's plenty more to i would like to add eventually  (like editing books/learnings and tracking read progress).
 
