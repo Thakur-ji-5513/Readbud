@@ -313,7 +313,7 @@ try:
             choices.append(questionary.Choice(title="Back to home", value=None))
 
             target_id = questionary.select("Select a learning to delete:", choices=choices).ask()
-            if target_id is None:
+            if target_id is None or target_id == "Back to home":
                 screen = "home"
             elif questionary.confirm(f"Delete learning #{target_id}?", default=False).ask():
                 delete_learning(target_id)
